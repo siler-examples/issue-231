@@ -5,7 +5,7 @@
   "require": {
     "leocavalcante/siler": "dev-master",
     "swoole/ide-helper": "^4.4",
-    "webonyx/graphql-php": "^0.13.8",
+    "webonyx/graphql-php": "^15.32.2",
     "textalk/websocket": "^1.2"
   },
   "license": "MIT",
